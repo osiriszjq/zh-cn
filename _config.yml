@@ -6,6 +6,8 @@
 # `jekyll serve`. If you change this file, please restart the server process.
 
 # Site Settings
+url: "https://osiriszjq.github.io"
+baseurl: "/zh-cn"
 title                    : "郑剑桥"
 description              : "人工智能学院<br>中国地质大学（北京）"
 repository               : "osiriszjq/zh-cn"
@@ -65,9 +67,9 @@ author:
 # Reading Files
 include:
   - .htaccess
-  - _pages
   - files
 exclude:
+  - _pages
   - docs
   - google_scholar_crawler
   - "*.sublime-project"
